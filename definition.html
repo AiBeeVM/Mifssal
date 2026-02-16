@@ -1,0 +1,141 @@
+<!-- definition.html -->
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مِفصال - تعريف عسر القراءة اللغوي</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;}
+        body{font-family:'Cairo',sans-serif;background:#f8fafc;color:#1e3a5f;line-height:1.7;}
+        .container{max-width:1100px;margin:0 auto;padding:0 20px;}
+        .navbar{display:flex;justify-content:space-between;align-items:center;padding:20px 0;border-bottom:1px solid #e2e8f0;flex-wrap:wrap;background:white;}
+        .logo{font-size:1.8rem;font-weight:700;color:#1e3a5f;}
+        .logo span{color:#d44c2f;}
+        .nav-links{display:flex;gap:25px;align-items:center;flex-wrap:wrap;}
+        .nav-links a{text-decoration:none;color:#2c3e50;font-weight:500;transition:color 0.3s;font-size:1rem;}
+        .nav-links a:hover,.nav-links a.active{color:#d44c2f;}
+        .lang-switch{display:flex;gap:5px;margin-right:15px;}
+        .lang-btn{background:#e2e8f0;border:none;padding:5px 12px;border-radius:20px;font-size:0.8rem;font-weight:600;cursor:pointer;color:#1e3a5f;}
+        .lang-btn.active{background:#1e3a5f;color:white;}
+        .lang-btn:disabled{opacity:0.5;cursor:not-allowed;}
+        .page-header{background:linear-gradient(145deg,#f1f5f9,#fff);padding:40px 0 20px;margin-bottom:30px;border-bottom:1px solid #e2e8f0;}
+        .page-header h1{font-size:2.2rem;color:#1e3a5f;margin-bottom:10px;}
+        .page-header p{font-size:1.1rem;color:#2c3e50;max-width:800px;}
+        .section{background:#fff;border-radius:20px;padding:30px;margin-bottom:30px;box-shadow:0 5px 15px rgba(0,0,0,0.02);border:1px solid #eef2f6;}
+        .section h2{font-size:1.8rem;color:#1e3a5f;margin-bottom:20px;position:relative;padding-bottom:10px;}
+        .section h2::after{content:'';position:absolute;bottom:0;right:0;width:60px;height:3px;background:#d44c2f;}
+        .section h3{font-size:1.4rem;color:#1e3a5f;margin:25px 0 15px;}
+        .section p{color:#2c3e50;margin-bottom:15px;font-size:1.05rem;}
+        .highlight-box{background:#f1f5f9;border-right:4px solid #d44c2f;padding:20px;border-radius:12px;margin:20px 0;}
+        .comparison-table{width:100%;border-collapse:collapse;margin:25px 0;font-size:0.95rem;}
+        .comparison-table th{background:#1e3a5f;color:#fff;padding:12px;font-weight:600;}
+        .comparison-table td{border:1px solid #e2e8f0;padding:12px;vertical-align:top;}
+        .comparison-table tr:nth-child(even){background:#f8fafc;}
+        .icon-list{list-style:none;padding:0;}
+        .icon-list li{margin-bottom:12px;padding-right:30px;position:relative;}
+        .icon-list li i{position:absolute;right:0;top:3px;color:#d44c2f;font-size:1.2rem;}
+        .ref-box{background:#f1f5f9;border-radius:16px;padding:20px;margin-top:30px;font-size:0.9rem;color:#2c3e50;border:1px dashed #1e3a5f;}
+        .ref-box a{color:#1e3a5f;text-decoration:none;border-bottom:1px dotted;}
+        .ref-box a:hover{color:#d44c2f;}
+        .btn-back{display:inline-block;margin-top:20px;background:#1e3a5f;color:#fff;padding:10px 25px;border-radius:50px;text-decoration:none;font-weight:600;transition:0.3s;}
+        .btn-back:hover{background:#0f2a44;}
+        .footer{background:#1e3a5f;color:#fff;padding:40px 0 20px;margin-top:60px;text-align:center;}
+        .footer p{color:#a0b8d0;font-size:0.9rem;}
+        .disclaimer{font-size:0.8rem;margin-top:20px;color:#94a3b8;}
+        @media (max-width:768px){.navbar{flex-direction:column;gap:15px;}.nav-links{justify-content:center;}}
+    </style>
+</head>
+<body>
+<div class="container">
+    <nav class="navbar">
+        <div class="logo">مِفصال <span>| مرجع عسر القراءة</span></div>
+        <div class="nav-links">
+            <a href="index.html">الرئيسية</a>
+            <a href="definition.html" class="active">تعريف</a>
+            <a href="types.html">أنواع</a>
+            <a href="guide.html">دليل علاجي</a>
+            <a href="resources.html">موارد</a>
+            <a href="contact.html">اتصل بنا</a>
+            <div class="lang-switch">
+                <button class="lang-btn active">العربية</button>
+                <button class="lang-btn" disabled>Français</button>
+            </div>
+        </div>
+    </nav>
+</div>
+
+<div class="page-header">
+    <div class="container">
+        <h1>ما هو عسر القراءة اللغوي؟</h1>
+        <p>تعريف علمي دقيق وفق أحدث المعايير العالمية (DSM-5 و ICD-11)، مع تحليل خاص للسياق اللغوي الجزائري.</p>
+    </div>
+</div>
+
+<div class="container">
+    <div class="section">
+        <h2>التوصيف العلمي والسريري</h2>
+        <p>لقد انتقل الفهم العلمي لعُسر القراءة من كونه مجرد "صعوبة في التعرف على الكلمات" إلى اعتباره اضطراباً لغوياً شاملاً يؤثر على معالجة الأصوات والرموز. يُعرّف عُسر القراءة اللغوي بأنه اضطراب تعلم محدد ذو أصل عصبي بيولوجي، يتميز بصعوبات في التعرف الدقيق أو الطليق على الكلمات، وضعف مهارات التهجئة وفك التشفير.</p>
+        <p>تنجم هذه الصعوبات عادة عن نقص في المكون الفونولوجي للغة، والذي غالباً ما يكون غير متوقع بالنظر إلى القدرات المعرفية الأخرى وتوفر التعليم الفعال. تشير البيانات العلمية إلى أن عُسر القراءة اللغوي ليس مجرد "تأخر دراسي" بل هو خلل في "الترميز الفونولوجي"، أي القدرة على تمثيل أصوات اللغة في الذاكرة وربطها بالرموز المكتوبة. هذا الخلل يؤدي إلى استنزاف الموارد المعرفية للطفل في عملية فك التشفير، مما يترك القليل من الجهد الذهني لعملية "الفهم القرائي".</p>
+        <div class="highlight-box">
+            <p><i class="fas fa-quote-right" style="color:#d44c2f;margin-left:8px;"></i> الطفل المصاب بعسر القراءة يستطيع فهم القصص عند سماعها، لكنه يعجز عن فهمها عند قراءتها بنفسه.</p>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>عسر القراءة في ضوء التصنيفات العالمية</h2>
+        <p>يشكل التمييز بين المصطلحات التشخيصية ضرورة منهجية للمختصين. فالدليل التشخيصي (DSM-5) يستخدم مصطلح "اضطراب التعلم المحدد" كمظلة كبرى، بينما يركز التصنيف الدولي (ICD-11) على "اضطراب التعلم النمائي مع ضعف في القراءة".</p>
+        <table class="comparison-table">
+            <tr><th>المعيار التشخيصي</th><th>الدليل التشخيصي والإحصائي الخامس (DSM-5)</th><th>التصنيف الدولي للأمراض (ICD-11)</th></tr>
+            <tr><td><strong>المصطلح الأساسي</strong></td><td>اضطراب التعلم المحدد (Specific Learning Disorder)</td><td>اضطراب التعلم النمائي (Developmental Learning Disorder)</td></tr>
+            <tr><td><strong>المحددات</strong></td><td>ضعف في القراءة، التعبير الكتابي، أو الرياضيات</td><td>ضعف في القراءة، الكتابة، أو الحساب</td></tr>
+            <tr><td><strong>الذكاء</strong></td><td>لا يشترط وجود فجوة كبيرة بين الذكاء والتحصيل (ولكن استبعاد الإعاقة الذهنية)</td><td>يميل إلى استبعاد الحالات التي يكون فيها الذكاء منخفضاً جداً (Cognitive Referencing)</td></tr>
+            <tr><td><strong>المدة الزمنية</strong></td><td>استمرار الصعوبات لمدة 6 أشهر على الأقل رغم التدخل</td><td>استمرار الصعوبات بشكل ملحوظ يؤثر على المسار النمائي</td></tr>
+        </table>
+    </div>
+
+    <div class="section">
+        <h2>التحديات اللغوية في البيئة الجزائرية</h2>
+        <p>يواجه الطفل الجزائري في الفئة العمرية 6-12 سنة وضعاً لغوياً فريداً يؤثر بشكل مباشر على تمظهرات عسر القراءة. فالانتقال من "اللغة الأم" (العامية أو الأمازيغية) إلى "لغة المدرسة" (العربية الفصحى المعاصرة) يتطلب بناء تمثيلات فونولوجية جديدة تمامًا.</p>
+        <h3>ثنائية اللغة وأثرها على الوعي الصوتي</h3>
+        <p>تعتبر العربية الفصحى بالنسبة للعديد من الأطفال الجزائريين "لغة ثانية" أو لغة رسمية يتم تعلمها فقط في السياق المدرسي. هذه الفجوة اللغوية تجعل من الصعب على الأطفال المصابين بعسر القراءة بناء وعي صوتي دقيق، حيث تختلف مخارج الحروف وقواعد التركيب الصوتي بين الدارجة والفصحى. تشير الدراسات إلى أن الأطفال الذين تختلف لهجتهم المحلية بشكل كبير عن اللغة المعيارية يظهرون صعوبات أكبر في اكتساب مبدأ "التحويل من الصوت إلى الحرف" (Grapheme-Phoneme Correspondence).</p>
+        <h3>الشفافية الإملائية ونظام التشكيل في العربية</h3>
+        <p>تتميز اللغة العربية بأنها لغة "شفافة" عندما تكون مشكلة (Vowelized)، حيث يرتبط كل حرف بصوت محدد، مما يسهل المهمة للقارئ المبتدئ. ومع ذلك، بمجرد الانتقال إلى النصوص غير المشكلة، يتحول النسق إلى "عميق" (Deep Orthography)، مما يفرض على الطفل الاعتماد على السياق والمعرفة الصرفية بدلاً من الفك الصوتي البسيط. بالنسبة للطفل الديسلكسي، يمثل غياب التشكيل في سنوات الدراسة المتقدمة (من السنة الثالثة ابتدائي فصاعداً) حاجزاً كبيراً أمام الطاقة القرائية.</p>
+        <h3>الخصائص البصرية والخطية للغة العربية</h3>
+        <p>يمثل الخط العربي المتصل (Cursive) تحدياً بصرياً إضافياً. فالحرف الواحد يغير شكله بناءً على موقعه (أول، وسط، آخر الكلمة)، كما أن هناك حروفاً تتشابه تماماً في الرسم وتختلف فقط في النقاط (ب، ت، ث، ن، ي). هذا التشابه البصري يرهق المعالجة البصرية لدى الطفل المصاب بعسر القراءة، ويؤدي إلى أخطاء متكررة في التمييز بين الحروف، خاصة في ظل ضعف الذاكرة البصرية قصيرة المدى.</p>
+        <div class="highlight-box">
+            <p><i class="fas fa-exclamation-triangle" style="color:#d44c2f;margin-left:8px;"></i> الخلط بين الحروف المتشابهة في الرسم (ج/ح/خ، د/ذ، ر/ز، س/ش، ص/ض، ط/ظ، ع/غ) هو أحد أكثر الأخطاء شيوعاً لدى الأطفال الجزائريين المصابين بعسر القراءة.</p>
+        </div>
+    </div>
+
+    <div class="ref-box">
+        <h4 style="color:#1e3a5f;margin-bottom:10px;">📚 المصادر العلمية المعتمدة</h4>
+        <p>تم إعداد هذا المحتوى بالاعتماد على:</p>
+        <ul style="columns:2;column-gap:30px;list-style:none;padding:0;">
+            <li>• الدليل التشخيصي والإحصائي الخامس (DSM-5)</li>
+            <li>• التصنيف الدولي للأمراض (ICD-11)</li>
+            <li>• دراسات في علم النفس العصبي اللغوي</li>
+            <li>• أبحاث محكمة في السياق الجزائري (جامعة سطيف، ورقلة)</li>
+            <li>• تقارير منظمة الصحة العالمية</li>
+            <li>• مايو كلينك (Mayo Clinic)</li>
+        </ul>
+        <p style="margin-top:15px;font-size:0.85rem;">للاستزادة، راجع قسم "الموارد" في المنصة.</p>
+    </div>
+
+    <div style="text-align:center;">
+        <a href="index.html" class="btn-back"><i class="fas fa-arrow-right" style="margin-left:8px;"></i> العودة إلى الرئيسية</a>
+    </div>
+</div>
+
+<div class="footer">
+    <div class="container">
+        <p>© 2025 منصة مِفصال - مشروع تطوعي جزائري | جميع الحقوق محفوظة</p>
+        <p class="disclaimer">هذه المنصة إرشادية ولا تغني عن الاستشارة الطبية أو التربوية المتخصصة.</p>
+    </div>
+</div>
+</body>
+</html>

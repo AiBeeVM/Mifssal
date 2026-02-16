@@ -1,0 +1,146 @@
+<!-- contact.html -->
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مِفصال - اتصل بنا</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;}
+        body{font-family:'Cairo',sans-serif;background:#f8fafc;color:#1e3a5f;line-height:1.6;}
+        .container{max-width:800px;margin:0 auto;padding:0 20px;}
+        .navbar{display:flex;justify-content:space-between;align-items:center;padding:20px 0;border-bottom:1px solid #e2e8f0;flex-wrap:wrap;background:white;}
+        .logo{font-size:1.8rem;font-weight:700;color:#1e3a5f;}
+        .logo span{color:#d44c2f;}
+        .nav-links{display:flex;gap:25px;align-items:center;flex-wrap:wrap;}
+        .nav-links a{text-decoration:none;color:#2c3e50;font-weight:500;transition:color 0.3s;font-size:1rem;}
+        .nav-links a:hover,.nav-links a.active{color:#d44c2f;}
+        .lang-switch{display:flex;gap:5px;margin-right:15px;}
+        .lang-btn{background:#e2e8f0;border:none;padding:5px 12px;border-radius:20px;font-size:0.8rem;font-weight:600;cursor:pointer;color:#1e3a5f;}
+        .lang-btn.active{background:#1e3a5f;color:white;}
+        .lang-btn:disabled{opacity:0.5;cursor:not-allowed;}
+        .page-header{background:linear-gradient(145deg,#f1f5f9,#fff);padding:40px 0 20px;margin-bottom:30px;border-bottom:1px solid #e2e8f0;}
+        .page-header h1{font-size:2.2rem;color:#1e3a5f;margin-bottom:10px;}
+        .page-header p{font-size:1.1rem;color:#2c3e50;max-width:800px;}
+        .contact-card{background:white;border-radius:20px;padding:30px;box-shadow:0 5px 15px rgba(0,0,0,0.03);border:1px solid #eef2f6;margin-bottom:30px;}
+        .contact-info{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;margin:30px 0;}
+        .info-item{background:#f1f5f9;border-radius:16px;padding:20px;text-align:center;}
+        .info-item i{font-size:2rem;color:#d44c2f;margin-bottom:10px;}
+        .info-item h3{font-size:1.2rem;color:#1e3a5f;margin-bottom:8px;}
+        .info-item p{color:#2c3e50;font-size:0.95rem;}
+        .info-item a{color:#d44c2f;text-decoration:none;}
+        .form-group{margin-bottom:20px;}
+        .form-group label{display:block;margin-bottom:8px;color:#1e3a5f;font-weight:600;}
+        .form-group input,.form-group textarea{width:100%;padding:12px;border:2px solid #e2e8f0;border-radius:12px;font-family:'Cairo',sans-serif;font-size:1rem;}
+        .form-group input:focus,.form-group textarea:focus{outline:none;border-color:#d44c2f;}
+        .btn-primary{background:#d44c2f;color:white;padding:12px 35px;border-radius:50px;font-weight:600;font-size:1.1rem;transition:background 0.3s;border:none;cursor:pointer;text-decoration:none;display:inline-block;}
+        .btn-primary:hover{background:#b63e25;}
+        .btn-back{display:inline-block;margin:30px 0;background:#1e3a5f;color:white;padding:10px 30px;border-radius:50px;text-decoration:none;font-weight:600;transition:0.3s;}
+        .btn-back:hover{background:#0f2a44;}
+        .footer{background:#1e3a5f;color:white;padding:40px 0 20px;margin-top:60px;text-align:center;}
+        .footer p{color:#a0b8d0;font-size:0.9rem;}
+        .disclaimer{font-size:0.8rem;margin-top:20px;color:#94a3b8;}
+        @media (max-width:768px){.navbar{flex-direction:column;gap:15px;}.nav-links{justify-content:center;}}
+    </style>
+</head>
+<body>
+<div class="container">
+    <nav class="navbar">
+        <div class="logo">مِفصال <span>| مرجع عسر القراءة</span></div>
+        <div class="nav-links">
+            <a href="index.html">الرئيسية</a>
+            <a href="definition.html">تعريف</a>
+            <a href="types.html">أنواع</a>
+            <a href="guide.html">دليل علاجي</a>
+            <a href="resources.html">موارد</a>
+            <a href="contact.html" class="active">اتصل بنا</a>
+            <div class="lang-switch">
+                <button class="lang-btn active">العربية</button>
+                <button class="lang-btn" disabled>Français</button>
+            </div>
+        </div>
+    </nav>
+</div>
+
+<div class="page-header">
+    <div class="container">
+        <h1>اتصل بنا</h1>
+        <p>نرحب باستفساراتكم واقتراحاتكم. فريق منصة مِفصال يسرّه التواصل معكم.</p>
+    </div>
+</div>
+
+<div class="container">
+    <div class="contact-card">
+        <h2 style="color:#1e3a5f; margin-bottom:20px;">معلومات التواصل</h2>
+        <div class="contact-info">
+            <div class="info-item">
+                <i class="fas fa-envelope"></i>
+                <h3>البريد الإلكتروني</h3>
+                <p><a href="mailto:contact@mifsal.dz">contact@mifsal.dz</a></p>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-phone-alt"></i>
+                <h3>الهاتف</h3>
+                <p>+213 (0) 00 00 00 00</p>
+                <p style="font-size:0.8rem;">(ساعات العمل: 9ص–4م)</p>
+            </div>
+            <div class="info-item">
+                <i class="fab fa-facebook"></i>
+                <h3>فيسبوك</h3>
+                <p><a href="#">/mifsal.dz</a></p>
+            </div>
+            <div class="info-item">
+                <i class="fab fa-youtube"></i>
+                <h3>يوتيوب</h3>
+                <p><a href="#">@mifsal</a></p>
+            </div>
+        </div>
+    </div>
+
+    <div class="contact-card">
+        <h2 style="color:#1e3a5f; margin-bottom:20px;">أرسل لنا رسالة</h2>
+        <form id="contactForm" onsubmit="return false;">
+            <div class="form-group">
+                <label for="name">الاسم الكامل</label>
+                <input type="text" id="name" placeholder="أدخل اسمك">
+            </div>
+            <div class="form-group">
+                <label for="email">البريد الإلكتروني</label>
+                <input type="email" id="email" placeholder="example@domain.com">
+            </div>
+            <div class="form-group">
+                <label for="subject">الموضوع</label>
+                <input type="text" id="subject" placeholder="عنوان الرسالة">
+            </div>
+            <div class="form-group">
+                <label for="message">الرسالة</label>
+                <textarea id="message" rows="5" placeholder="اكتب رسالتك هنا..."></textarea>
+            </div>
+            <div style="text-align:center;">
+                <button type="button" class="btn-primary" onclick="alert('شكراً لتواصلك معنا. سيتم الرد في أقرب وقت.')">إرسال</button>
+            </div>
+        </form>
+        <p style="margin-top:15px; color:#2c3e50; font-size:0.9rem;">* هذه واجهة تجريبية. سيتم تفعيل الإرسال الفعلي قريباً.</p>
+    </div>
+
+    <div style="text-align:center;">
+        <a href="index.html" class="btn-back"><i class="fas fa-arrow-right" style="margin-left:8px;"></i> العودة إلى الرئيسية</a>
+    </div>
+</div>
+
+<div class="footer">
+    <div class="container">
+        <p>© 2025 منصة مِفصال - مشروع تطوعي جزائري | جميع الحقوق محفوظة</p>
+        <p class="disclaimer">هذه المنصة إرشادية ولا تغني عن الاستشارة الطبية أو التربوية المتخصصة.</p>
+    </div>
+</div>
+
+<script>
+    // يمكن إضافة أي وظائف مستقبلية هنا
+</script>
+</body>
+</html>

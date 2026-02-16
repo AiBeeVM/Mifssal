@@ -1,0 +1,192 @@
+<!-- guide.html -->
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مِفصال - الدليل العلاجي لعسر القراءة</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;}
+        body{font-family:'Cairo',sans-serif;background:#f8fafc;color:#1e3a5f;line-height:1.7;}
+        .container{max-width:1200px;margin:0 auto;padding:0 20px;}
+        .navbar{display:flex;justify-content:space-between;align-items:center;padding:20px 0;border-bottom:1px solid #e2e8f0;flex-wrap:wrap;background:white;}
+        .logo{font-size:1.8rem;font-weight:700;color:#1e3a5f;}
+        .logo span{color:#d44c2f;}
+        .nav-links{display:flex;gap:25px;align-items:center;flex-wrap:wrap;}
+        .nav-links a{text-decoration:none;color:#2c3e50;font-weight:500;transition:color 0.3s;font-size:1rem;}
+        .nav-links a:hover,.nav-links a.active{color:#d44c2f;}
+        .lang-switch{display:flex;gap:5px;margin-right:15px;}
+        .lang-btn{background:#e2e8f0;border:none;padding:5px 12px;border-radius:20px;font-size:0.8rem;font-weight:600;cursor:pointer;color:#1e3a5f;}
+        .lang-btn.active{background:#1e3a5f;color:white;}
+        .lang-btn:disabled{opacity:0.5;cursor:not-allowed;}
+        .page-header{background:linear-gradient(145deg,#f1f5f9,#fff);padding:40px 0 20px;margin-bottom:30px;border-bottom:1px solid #e2e8f0;}
+        .page-header h1{font-size:2.2rem;color:#1e3a5f;margin-bottom:10px;}
+        .page-header p{font-size:1.1rem;color:#2c3e50;max-width:800px;}
+        .section{background:#fff;border-radius:20px;padding:30px;margin-bottom:30px;box-shadow:0 5px 15px rgba(0,0,0,0.02);border:1px solid #eef2f6;}
+        .section h2{font-size:1.8rem;color:#1e3a5f;margin-bottom:20px;position:relative;padding-bottom:10px;}
+        .section h2::after{content:'';position:absolute;bottom:0;right:0;width:60px;height:3px;background:#d44c2f;}
+        .section h3{font-size:1.4rem;color:#1e3a5f;margin:25px 0 15px;}
+        .section h4{font-size:1.2rem;color:#1e3a5f;margin:20px 0 10px;}
+        .section p{color:#2c3e50;margin-bottom:15px;font-size:1.05rem;}
+        .highlight-box{background:#f1f5f9;border-right:4px solid #d44c2f;padding:20px;border-radius:12px;margin:20px 0;}
+        .strategy-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin:30px 0;}
+        .strategy-card{background:#f8fafc;border-radius:16px;padding:25px;border:1px solid #e2e8f0;transition:0.3s;}
+        .strategy-card:hover{border-color:#d44c2f;}
+        .strategy-card i{font-size:2rem;color:#d44c2f;margin-bottom:15px;}
+        .strategy-card h4{font-size:1.2rem;margin-bottom:10px;}
+        .example-box{background:#fff;border:1px solid #e2e8f0;padding:15px;border-radius:12px;margin:15px 0;font-size:0.95rem;}
+        .example-box i{color:#d44c2f;margin-left:5px;}
+        .tip-box{background:#e6f7e6;border-right:4px solid #28a745;padding:15px;border-radius:8px;margin:15px 0;}
+        .warning-box{background:#fff3cd;border-right:4px solid #ffc107;padding:15px;border-radius:8px;margin:15px 0;}
+        .btn-back{display:inline-block;margin:30px 0;background:#1e3a5f;color:white;padding:10px 30px;border-radius:50px;text-decoration:none;font-weight:600;transition:0.3s;}
+        .btn-back:hover{background:#0f2a44;}
+        .footer{background:#1e3a5f;color:white;padding:40px 0 20px;margin-top:60px;text-align:center;}
+        .footer p{color:#a0b8d0;font-size:0.9rem;}
+        .disclaimer{font-size:0.8rem;margin-top:20px;color:#94a3b8;}
+        table{width:100%;border-collapse:collapse;margin:20px 0;}
+        th{background:#1e3a5f;color:white;padding:12px;}
+        td{border:1px solid #e2e8f0;padding:12px;}
+        @media (max-width:768px){.navbar{flex-direction:column;gap:15px;}.nav-links{justify-content:center;}}
+    </style>
+</head>
+<body>
+<div class="container">
+    <nav class="navbar">
+        <div class="logo">مِفصال <span>| مرجع عسر القراءة</span></div>
+        <div class="nav-links">
+            <a href="index.html">الرئيسية</a>
+            <a href="definition.html">تعريف</a>
+            <a href="types.html">أنواع</a>
+            <a href="guide.html" class="active">دليل علاجي</a>
+            <a href="resources.html">موارد</a>
+            <a href="contact.html">اتصل بنا</a>
+            <div class="lang-switch">
+                <button class="lang-btn active">العربية</button>
+                <button class="lang-btn" disabled>Français</button>
+            </div>
+        </div>
+    </nav>
+</div>
+
+<div class="page-header">
+    <div class="container">
+        <h1>الدليل العلاجي والتطبيقي</h1>
+        <p>استراتيجيات التدخل والتمكين القائمة على البراهين العلمية، مكيفة للسياق الجزائري.</p>
+    </div>
+</div>
+
+<div class="container">
+    <div class="section">
+        <p style="font-size:1.1rem;">تعتمد منصة مِفصال رؤية علاجية قائمة على "التدريب التراكمي" و"منهج الحواس المتعددة" (MSL)، وهي مقاربات أثبتت فعاليتها عالمياً في إعادة تشكيل المسارات العصبية للقراءة. الهدف ليس "شفاء" الديسلكسيا، بل تمكين الطفل من استراتيجيات تعويضية تجعله قارئاً مستقلاً وناجحاً.</p>
+    </div>
+
+    <div class="section" id="phonological-ex">
+        <h2>1. منهج القراءة الصوتية المنظم (Structured Phonics)</h2>
+        <p>يجب أن ينتقل التعليم من الكل إلى الجزء، ومن البسيط إلى المعقد، مع التركيز على:</p>
+        <ul style="margin-right:20px;margin-bottom:20px;">
+            <li><strong>تعليم أصوات الحروف وليس أسمائها:</strong> مثلاً صوت حرف "ب" هو /b/ وليس "باء".</li>
+            <li><strong>الدمج الصوتي (Blending):</strong> دمج الأصوات المنفردة لتكوين كلمة (سَ + مَ + كَ = سَمَك).</li>
+            <li><strong>التقطيع الصوتي (Segmenting):</strong> تقسيم الكلمة إلى أصواتها (سَمَك ← سَ-مَ-كَ).</li>
+            <li><strong>التحليل والتركيب:</strong> استخدام الحروف المغناطيسية أو المكعبات لتمثيل الأصوات.</li>
+        </ul>
+        <div class="example-box">
+            <i class="fas fa-lightbulb"></i>
+            <strong>مثال تطبيقي جزائري:</strong> مع كلمة "مدرسة" - يطلب من الطفل تقسيمها إلى مقاطع: مد-ر-س-ة، ثم تركيبها مرة أخرى.
+        </div>
+    </div>
+
+    <div class="section" id="msl-ex">
+        <h2>2. استراتيجيات الحواس المتعددة (MSL)</h2>
+        <p>هي أكثر الطرق فاعلية عالمياً، وتعتمد على توظيف البصر، السمع، اللمس، والحركة في آن واحد لتثبيت التعلم.</p>
+        <div class="strategy-grid">
+            <div class="strategy-card"><i class="fas fa-eye"></i><h4>البصر</h4><p>رؤية الحرف بشكل واضح، استخدام بطاقات ملونة، تتبع الحروف بالأصابع.</p></div>
+            <div class="strategy-card"><i class="fas fa-ear"></i><h4>السمع</h4><p>نطق الصوت بوضوح، استخدام التسجيلات الصوتية، الترديد الجماعي.</p></div>
+            <div class="strategy-card"><i class="fas fa-hand"></i><h4>اللمس</h4><p>كتابة الحروف على الرمل أو الصلصال، استخدام الحروف البارزة.</p></div>
+            <div class="strategy-card"><i class="fas fa-running"></i><h4>الحركة</h4><p>تتبع الحروف في الهواء، القفز على أشكال الحروف المرسومة على الأرض.</p></div>
+        </div>
+        <div class="highlight-box">
+            <p><i class="fas fa-quote-right" style="color:#d44c2f;margin-left:8px;"></i> دع طفلك يلمس الحرف (في الرمل أو الصلصال) أثناء نطق صوته بوضوح، لتقوية الرابط السمعي-البصري-الحركي.</p>
+        </div>
+    </div>
+
+    <div class="section" id="morphological-ex">
+        <h2>3. الوعي الصرفي التكاملي</h2>
+        <p>تعتمد العربية على نظام "الجذر والوزن". تنمية الوعي الصرفي تساعد الطفل على فهم العلاقات بين الكلمات واستيعاب المعاني.</p>
+        <div class="strategy-grid" style="grid-template-columns:repeat(auto-fit,minmax(250px,1fr));">
+            <div class="strategy-card"><h4>ألعاب الجذر</h4><p>استخراج الجذر الثلاثي من كلمات مختلفة (مدرسة، مدرس، دراسة ← جذرها د-ر-س).</p></div>
+            <div class="strategy-card"><h4>التصريف اللفظي</h4><p>تدريب على تحويل الفعل إلى أزمنة مختلفة (كتب، يكتب، سيكتب).</p></div>
+            <div class="strategy-card"><h4>المشتقات</h4><p>تكوين كلمات جديدة من نفس الجذر باستخدام أوزان مختلفة (عَلِم، عالِم، معلوم، معلم).</p></div>
+        </div>
+    </div>
+
+    <div class="section" id="memory-ex">
+        <h2>4. تقوية الذاكرة العاملة اللغوية</h2>
+        <p>الذاكرة العاملة هي "المساحة الذهنية" التي تسمح بالاحتفاظ بالمعلومات ومعالجتها. الأطفال المصابون بعسر القراءة غالباً ما يعانون من سعة محدودة لهذه الذاكرة (4 وحدات مقارنة بـ 7 لدى العاديين).</p>
+        <h4>استراتيجيات عملية:</h4>
+        <ul style="margin-right:20px;margin-bottom:20px;">
+            <li><strong>تقسيم المهام:</strong> تجزئة التعليمات الطويلة إلى خطوات صغيرة جداً.</li>
+            <li><strong>التكرار المتباعد:</strong> إعادة عرض المعلومات على فترات متزايدة.</li>
+            <li><strong>الدعم البصري:</strong> استخدام الصور والرسوم البيانية لتذكير الطفل بالتعليمات.</li>
+            <li><strong>ألعاب الذاكرة:</strong> مثل "الكرة الثلجية" (إضافة كلمة جديدة كل مرة).</li>
+        </ul>
+        <div class="example-box">
+            <i class="fas fa-lightbulb"></i>
+            <strong>مثال:</strong> بدلاً من قول "افتح الكتاب، اختر التمرين الثالث، اكتب الجملة الأولى"، قل خطوة بخطوة مع التأكيد البصري.
+        </div>
+    </div>
+
+    <div class="section" id="family-school">
+        <h2>5. دور الأسرة والمدرسة: نحو بيئة داعمة</h2>
+        <h3>استراتيجيات الدعم الأسري</h3>
+        <ul style="margin-right:20px;margin-bottom:20px;">
+            <li><strong>القراءة اليومية المشتركة:</strong> القراءة للطفل مع تتبع الكلمات بالإصبع، مما ينمي الحصيلة اللغوية دون إجهاد.</li>
+            <li><strong>بناء الثقة:</strong> الثناء على الجهد والمثابرة وليس على الدرجات فقط.</li>
+            <li><strong>تنظيم الوقت:</strong> تقسيم وقت الدراسة إلى جلسات قصيرة (20 دقيقة) مع استراحات حركية.</li>
+        </ul>
+        <h3>دور المعلم في القسم الشامل</h3>
+        <ul style="margin-right:20px;margin-bottom:20px;">
+            <li><strong>التعديلات غير الجوهرية:</strong> السماح باستخدام "مسطرة القراءة" لتجنب تداخل الأسطر، واستخدام أوراق ذات خط كبير.</li>
+            <li><strong>التقييم العادل:</strong> تقييم معلومات الطفل في المواد غير اللغوية شفهياً، وعدم حسم النقاط بسبب الأخطاء الإملائية.</li>
+            <li><strong>البيئة الآمنة:</strong> حماية الطفل من السخرية بسبب بطء القراءة، وتعزيز ثقافة تقبل الاختلاف.</li>
+        </ul>
+        <div class="warning-box">
+            <i class="fas fa-gavel"></i>
+            <strong> القانون الجزائري:</strong> ينص القانون التوجيهي للتربية الوطنية (رقم 08-04) على حق الطفل في "المعالجة البيداغوجية" والتكييفات اللازمة. يمكن للمعلمين والأولياء المطالبة بهذه التعديلات.
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>ملخص الاستراتيجيات العلاجية</h2>
+        <table>
+            <tr><th>المجال</th><th>الاستراتيجية</th><th>مثال تطبيقي</th></tr>
+            <tr><td>الوعي الصوتي</td><td>الدمج والتقطيع</td><td>ألعاب المكعبات الصوتية</td></tr>
+            <tr><td>الذاكرة العاملة</td><td>تقسيم المهام + دعم بصري</td><td>بطاقات تعليمات مصورة</td></tr>
+            <tr><td>الوعي الصرفي</td><td>ألعاب الجذر والوزن</td><td>استخراج الجذور من كلمات</td></tr>
+            <tr><td>القراءة</td><td>القراءة المتكررة والنصوص القصيرة</td><td>قراءة نفس النص 3 مرات</td></tr>
+        </table>
+    </div>
+
+    <div class="section">
+        <div class="tip-box">
+            <i class="fas fa-heart" style="color:#28a745;"></i>
+            <strong>تذكر:</strong> التحسن لا يعني اختفاء الديسلكسيا تماماً، بل يعني امتلاك الطفل استراتيجيات تعويضية تجعله قارئاً مستقلاً. التقدم يحتاج صبراً ووقتاً.
+        </div>
+    </div>
+
+    <div style="text-align:center;">
+        <a href="index.html" class="btn-back"><i class="fas fa-arrow-right" style="margin-left:8px;"></i> العودة إلى الرئيسية</a>
+    </div>
+</div>
+
+<div class="footer">
+    <div class="container">
+        <p>© 2025 منصة مِفصال - مشروع تطوعي جزائري | جميع الحقوق محفوظة</p>
+        <p class="disclaimer">هذه المنصة إرشادية ولا تغني عن الاستشارة الطبية أو التربوية المتخصصة.</p>
+    </div>
+</div>
+</body>
+</html>

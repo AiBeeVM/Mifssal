@@ -1,0 +1,173 @@
+<!-- types.html -->
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مِفصال - أنواع عسر القراءة اللغوي</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;}
+        body{font-family:'Cairo',sans-serif;background:#f8fafc;color:#1e3a5f;line-height:1.7;}
+        .container{max-width:1200px;margin:0 auto;padding:0 20px;}
+        .navbar{display:flex;justify-content:space-between;align-items:center;padding:20px 0;border-bottom:1px solid #e2e8f0;flex-wrap:wrap;background:white;}
+        .logo{font-size:1.8rem;font-weight:700;color:#1e3a5f;}
+        .logo span{color:#d44c2f;}
+        .nav-links{display:flex;gap:25px;align-items:center;flex-wrap:wrap;}
+        .nav-links a{text-decoration:none;color:#2c3e50;font-weight:500;transition:color 0.3s;font-size:1rem;}
+        .nav-links a:hover,.nav-links a.active{color:#d44c2f;}
+        .lang-switch{display:flex;gap:5px;margin-right:15px;}
+        .lang-btn{background:#e2e8f0;border:none;padding:5px 12px;border-radius:20px;font-size:0.8rem;font-weight:600;cursor:pointer;color:#1e3a5f;}
+        .lang-btn.active{background:#1e3a5f;color:white;}
+        .lang-btn:disabled{opacity:0.5;cursor:not-allowed;}
+        .page-header{background:linear-gradient(145deg,#f1f5f9,#fff);padding:40px 0 20px;margin-bottom:30px;border-bottom:1px solid #e2e8f0;}
+        .page-header h1{font-size:2.2rem;color:#1e3a5f;margin-bottom:10px;}
+        .page-header p{font-size:1.1rem;color:#2c3e50;max-width:800px;}
+        .section{margin-bottom:50px;}
+        .section-title{font-size:2rem;color:#1e3a5f;margin-bottom:30px;position:relative;padding-bottom:10px;}
+        .section-title::after{content:'';position:absolute;bottom:0;right:0;width:80px;height:4px;background:#d44c2f;}
+        .subsection-title{font-size:1.5rem;color:#1e3a5f;margin:30px 0 15px;}
+        .types-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:25px;margin:30px 0;}
+        .type-card{background:white;border-radius:20px;overflow:hidden;box-shadow:0 5px 15px rgba(0,0,0,0.03);border:1px solid #eef2f6;transition:0.3s;}
+        .type-card:hover{transform:translateY(-5px);border-color:#d44c2f;}
+        .card-header{padding:20px;border-bottom:1px solid #eef2f6;display:flex;align-items:center;gap:15px;}
+        .card-header i{font-size:2rem;color:#d44c2f;}
+        .card-header h3{font-size:1.3rem;color:#1e3a5f;}
+        .card-body{padding:20px;}
+        .card-body p{color:#2c3e50;margin-bottom:15px;}
+        .example-box{background:#f1f5f9;padding:15px;border-radius:12px;margin:15px 0;font-size:0.95rem;}
+        .example-box i{color:#d44c2f;margin-left:5px;}
+        .error-table{width:100%;border-collapse:collapse;margin:25px 0;background:white;border-radius:16px;overflow:hidden;box-shadow:0 5px 15px rgba(0,0,0,0.03);}
+        .error-table th{background:#1e3a5f;color:white;padding:15px;font-weight:600;font-size:1rem;}
+        .error-table td{border:1px solid #e2e8f0;padding:15px;vertical-align:top;}
+        .error-table tr:nth-child(even){background:#f8fafc;}
+        .error-table td:first-child{font-weight:600;color:#1e3a5f;}
+        .badge{display:inline-block;background:#d44c2f;color:white;padding:5px 12px;border-radius:30px;font-size:0.8rem;margin-left:10px;}
+        .btn-back{display:inline-block;margin:30px 0;background:#1e3a5f;color:white;padding:10px 30px;border-radius:50px;text-decoration:none;font-weight:600;transition:0.3s;}
+        .btn-back:hover{background:#0f2a44;}
+        .footer{background:#1e3a5f;color:white;padding:40px 0 20px;margin-top:60px;text-align:center;}
+        .footer p{color:#a0b8d0;font-size:0.9rem;}
+        .disclaimer{font-size:0.8rem;margin-top:20px;color:#94a3b8;}
+        @media (max-width:768px){.navbar{flex-direction:column;gap:15px;}.nav-links{justify-content:center;}.error-table{font-size:0.8rem;}}
+    </style>
+</head>
+<body>
+<div class="container">
+    <nav class="navbar">
+        <div class="logo">مِفصال <span>| مرجع عسر القراءة</span></div>
+        <div class="nav-links">
+            <a href="index.html">الرئيسية</a>
+            <a href="definition.html">تعريف</a>
+            <a href="types.html" class="active">أنواع</a>
+            <a href="guide.html">دليل علاجي</a>
+            <a href="resources.html">موارد</a>
+            <a href="contact.html">اتصل بنا</a>
+            <div class="lang-switch">
+                <button class="lang-btn active">العربية</button>
+                <button class="lang-btn" disabled>Français</button>
+            </div>
+        </div>
+    </nav>
+</div>
+
+<div class="page-header">
+    <div class="container">
+        <h1>صور عسر القراءة اللغوي</h1>
+        <p>استعراض متكامل للأنماط السريرية الستة مع أمثلة تطبيقية من السياق المدرسي الجزائري.</p>
+    </div>
+</div>
+
+<div class="container">
+    <div class="section">
+        <p style="font-size:1.1rem; color:#2c3e50;">تتجلى صعوبات عُسر القراءة اللغوي في عدة مستويات مترابطة، حيث يتداخل الجانب الصوتي مع الجانب البصري والذاكرة العاملة لتشكيل صورة معقدة للاضطراب.</p>
+    </div>
+
+    <div class="section">
+        <div class="types-grid">
+            <div class="type-card" id="phonological">
+                <div class="card-header"><i class="fas fa-ear-listen"></i><h3>قصور الوعي الصوتي</h3></div>
+                <div class="card-body">
+                    <p>الوعي الصوتي هو القدرة على إدراك ومعالجة الوحدات الصوتية للغة المنطوقة، وهو المتنبئ الأول بالنجاح في القراءة.</p>
+                    <div class="example-box"><i class="fas fa-exclamation-circle"></i><strong>المظاهر السلوكية:</strong><ul style="margin-top:8px;padding-right:20px;"><li>صعوبة تقسيم الكلمات إلى أصوات (مثل: "مُعَلَّم" ← م-ع-ل-م)</li><li>الخلط بين الحروف المتقاربة (س/ص، ت/ط، د/ض)</li><li>مشكلات في التعرف على القوافي</li></ul></div>
+                    <p><strong>مثال جزائري:</strong> كتابة "صمكة" بدلاً من "سمكة" أو "طين" بدلاً من "تين".</p>
+                </div>
+            </div>
+            <div class="type-card" id="auditory">
+                <div class="card-header"><i class="fas fa-microphone-alt"></i><h3>صعوبة التمييز السمعي</h3></div>
+                <div class="card-body">
+                    <p>عدم القدرة على التمييز بين الأصوات المتشابهة، وصعوبة إدراك طول الصوت وقصره.</p>
+                    <div class="example-box"><i class="fas fa-exclamation-circle"></i><strong>المظاهر السلوكية:</strong><ul style="margin-top:8px;padding-right:20px;"><li>الخلط بين الحروف المتقاربة في النطق (س/ص، ت/ط)</li><li>صعوبة إدراك الفرق بين الصوت القصير والطويل</li></ul></div>
+                    <p><strong>مثال جزائري:</strong> كتابة "سار" بدلاً من "سَر" أو "صمكة" بدلاً من "سمكة".</p>
+                </div>
+            </div>
+            <div class="type-card" id="working-memory">
+                <div class="card-header"><i class="fas fa-brain"></i><h3>اضطرابات الذاكرة العاملة اللغوية</h3></div>
+                <div class="card-body">
+                    <p>الذاكرة العاملة هي "المساحة الذهنية" التي تسمح بالاحتفاظ بالمعلومات ومعالجتها في آن واحد.</p>
+                    <div class="example-box"><i class="fas fa-exclamation-circle"></i><strong>المظاهر السلوكية:</strong><ul style="margin-top:8px;padding-right:20px;"><li>نسيان بداية الكلمة الطويلة قبل الوصول إلى نهايتها</li><li>صعوبة اتباع التعليمات المركبة (3 خطوات فأكثر)</li><li>فقدان تسلسل الحروف في الكلمات الطويلة</li></ul></div>
+                    <p><strong>مثال جزائري:</strong> الطفل ينسى التعليمات: "افتح الكتاب، اختر التمرين الثالث، واكتب الجملة الأولى".</p>
+                </div>
+            </div>
+            <div class="type-card" id="reading">
+                <div class="card-header"><i class="fas fa-book-open"></i><h3>صعوبات القراءة (الطلاقة)</h3></div>
+                <div class="card-body">
+                    <p>قراءة بطيئة جداً ومجهدة، مع توقف كثير لتهجئة كل حرف على حدة.</p>
+                    <div class="example-box"><i class="fas fa-exclamation-circle"></i><strong>المظاهر السلوكية:</strong><ul style="margin-top:8px;padding-right:20px;"><li>حذف كلمات أو القفز بين الأسطر</li><li>عكس ترتيب الحروف (مثلاً: "بنت" ← "نبت")</li><li>صعوبة في التعرف على الكلمات المألوفة</li></ul></div>
+                    <p><strong>مثال جزائري:</strong> قراءة "قرب" بدلاً من "بقر" أو "يرق" بدلاً من "قري".</p>
+                </div>
+            </div>
+            <div class="type-card" id="writing">
+                <div class="card-header"><i class="fas fa-pen"></i><h3>صعوبات الكتابة الإملائية</h3></div>
+                <div class="card-body">
+                    <p>أخطاء متكررة في التهجئة، خاصة في المدود والهمزات والحروف المتشابهة.</p>
+                    <div class="example-box"><i class="fas fa-exclamation-circle"></i><strong>المظاهر السلوكية:</strong><ul style="margin-top:8px;padding-right:20px;"><li>التبديل الصوتي (كتابة الحرف بدلاً من آخر)</li><li>القلب المكاني (عكس ترتيب الحروف)</li><li>حذف حروف المد أو إضافة حركات زائدة</li></ul></div>
+                    <p><strong>مثال جزائري:</strong> كتابة "مدرس" بدلاً من "مدرسة" أو "كتاب" بدلاً من "كتاب".</p>
+                </div>
+            </div>
+            <div class="type-card" id="attention">
+                <div class="card-header"><i class="fas fa-eye"></i><h3>صعوبات الانتباه البصري والسمعي</h3></div>
+                <div class="card-body">
+                    <p>التشتت السريع بالمؤثرات الخارجية أثناء القراءة، وصعوبة التركيز على النص.</p>
+                    <div class="example-box"><i class="fas fa-exclamation-circle"></i><strong>المظاهر السلوكية:</strong><ul style="margin-top:8px;padding-right:20px;"><li>الانزعاج من الأصوات الجانبية أثناء المذاكرة</li><li>فقدان السطر بسهولة أثناء القراءة</li><li>إعادة قراءة نفس السطر عدة مرات</li></ul></div>
+                    <p><strong>مثال جزائري:</strong> الطفل يشتت بأقل صوت في القسم ولا يستطيع متابعة القراءة الجماعية.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2 class="subsection-title">تحليل أنماط الأخطاء الإملائية <span class="badge">دراسة ميدانية جزائرية</span></h2>
+        <p style="margin-bottom:20px;">من خلال تحليل عينات كتابية لأطفال جزائريين، يمكن رصد الأنماط الإحصائية التالية:</p>
+        <table class="error-table">
+            <thead><tr><th>نوع الصعوبة</th><th>المظهر السلوكي</th><th>أمثلة من الواقع المدرسي الجزائري</th><th>التفسير العصبي/اللغوي</th></tr></thead>
+            <tbody>
+                <tr><td>التبديل الصوتي</td><td>وضع حرف مكان آخر لاتحادهما في المخرج</td><td>"صمكة" بدل "سمكة"، "طين" بدل "تين"</td><td>خلل في التمييز السمعي-الفونولوجي</td></tr>
+                <tr><td>القلب المكاني</td><td>تغيير ترتيب الحروف داخل الكلمة</td><td>"بنت" ← "نبت"، "قرب" ← "يرق"</td><td>اضطراب في المعالجة البصرية التسلسلية</td></tr>
+                <tr><td>الحذف والإضافة</td><td>حذف حروف المد أو إضافة حركات زائدة</td><td>"مدرس" بدل "مدرسة"، "كتاب" بدل "كتاب"</td><td>ضعف الوعي الصوتي والقواعد الإملائية الأساسية</td></tr>
+                <tr><td>الخلط البصري</td><td>صعوبة التمييز بين الحروف المتشابهة في الرسم</td><td>الخلط بين (ج، ح، خ) أو (د، ذ) أو (ر، ز)</td><td>نقص في مهارات التمييز البصري الدقيق</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div style="background:#f1f5f9; border-radius:20px; padding:30px; text-align:center; margin:40px 0;">
+        <h3 style="color:#1e3a5f; margin-bottom:15px;">هل تريد معرفة كيفية التعامل مع هذه الصعوبات؟</h3>
+        <p style="margin-bottom:20px;">انتقل إلى الدليل العلاجي التطبيقي القائم على استراتيجيات الحواس المتعددة (MSL).</p>
+        <a href="guide.html" class="btn-back" style="background:#d44c2f;">الدليل العلاجي <i class="fas fa-arrow-left" style="margin-right:8px;"></i></a>
+    </div>
+
+    <div style="text-align:center;">
+        <a href="index.html" class="btn-back"><i class="fas fa-arrow-right" style="margin-left:8px;"></i> العودة إلى الرئيسية</a>
+    </div>
+</div>
+
+<div class="footer">
+    <div class="container">
+        <p>© 2025 منصة مِفصال - مشروع تطوعي جزائري | جميع الحقوق محفوظة</p>
+        <p class="disclaimer">هذه المنصة إرشادية ولا تغني عن الاستشارة الطبية أو التربوية المتخصصة.</p>
+    </div>
+</div>
+</body>
+</html>

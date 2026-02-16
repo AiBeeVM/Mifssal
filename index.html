@@ -1,0 +1,186 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مِفصال - مرجع عسر القراءة اللغوي للأطفال 6-12 سنة في الجزائر</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;}
+        body{font-family:'Cairo',sans-serif;background:#f8fafc;color:#1e3a5f;line-height:1.6;}
+        .container{max-width:1200px;margin:0 auto;padding:0 20px;}
+        .navbar{display:flex;justify-content:space-between;align-items:center;padding:20px 0;border-bottom:1px solid #e2e8f0;flex-wrap:wrap;background:white;}
+        .logo{font-size:1.8rem;font-weight:700;color:#1e3a5f;}
+        .logo span{color:#d44c2f;}
+        .nav-links{display:flex;gap:25px;align-items:center;flex-wrap:wrap;}
+        .nav-links a{text-decoration:none;color:#2c3e50;font-weight:500;transition:color 0.3s;font-size:1rem;}
+        .nav-links a:hover{color:#d44c2f;}
+        .lang-switch{display:flex;gap:5px;margin-right:15px;}
+        .lang-btn{background:#e2e8f0;border:none;padding:5px 12px;border-radius:20px;font-size:0.8rem;font-weight:600;cursor:pointer;color:#1e3a5f;}
+        .lang-btn.active{background:#1e3a5f;color:white;}
+        .lang-btn:disabled{opacity:0.5;cursor:not-allowed;}
+        .hero{display:flex;align-items:center;justify-content:space-between;gap:40px;padding:50px 0 30px;flex-wrap:wrap;}
+        .hero-content{flex:1;min-width:300px;}
+        .hero-content h1{font-size:2.8rem;font-weight:700;line-height:1.2;color:#1e3a5f;margin-bottom:20px;}
+        .hero-content p{font-size:1.2rem;color:#2c3e50;margin-bottom:25px;}
+        .hero-buttons{display:flex;gap:15px;flex-wrap:wrap;}
+        .btn-primary{background:#d44c2f;color:white;padding:12px 35px;border-radius:50px;font-weight:600;font-size:1.1rem;transition:background 0.3s;border:none;cursor:pointer;text-decoration:none;display:inline-block;}
+        .btn-primary:hover{background:#b63e25;}
+        .btn-secondary{background:transparent;color:#1e3a5f;padding:12px 35px;border-radius:50px;font-weight:600;font-size:1.1rem;border:2px solid #d0dce8;transition:0.3s;text-decoration:none;display:inline-block;}
+        .btn-secondary:hover{border-color:#d44c2f;}
+        .hero-image{flex:1;min-width:300px;text-align:center;}
+        .hero-image img{max-width:100%;height:auto;border-radius:20px;box-shadow:0 20px 40px rgba(0,0,0,0.1);}
+        .alert-bar{background:#fff3cd;border-right:4px solid #d44c2f;padding:15px 20px;border-radius:8px;margin:20px 0 30px;font-size:0.9rem;color:#1e3a5f;font-weight:500;}
+        .alert-bar i{color:#d44c2f;margin-left:8px;}
+        .section{padding:60px 0;border-bottom:1px solid #eef2f6;}
+        .section:last-of-type{border-bottom:none;}
+        .section-title{text-align:center;margin-bottom:40px;}
+        .section-title h2{font-size:2.2rem;color:#1e3a5f;margin-bottom:15px;}
+        .section-title p{font-size:1.1rem;color:#2c3e50;max-width:700px;margin:0 auto;}
+        .features-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:30px;margin-top:30px;}
+        .feature-card{background:white;padding:30px;border-radius:20px;text-align:center;box-shadow:0 5px 15px rgba(0,0,0,0.03);border:1px solid #eef2f6;transition:0.3s;}
+        .feature-card:hover{transform:translateY(-5px);border-color:#d44c2f;}
+        .feature-icon{font-size:2.5rem;color:#d44c2f;margin-bottom:20px;}
+        .feature-card h3{font-size:1.3rem;margin-bottom:10px;color:#1e3a5f;}
+        .feature-card p{color:#2c3e50;font-size:0.95rem;}
+        .how-it-works{background:#f1f5f9;border-radius:50px 50px 0 0;padding:60px 0;}
+        .steps{display:flex;justify-content:center;gap:30px;flex-wrap:wrap;margin-top:40px;}
+        .step{flex:1;min-width:200px;text-align:center;padding:20px;background:white;border-radius:20px;}
+        .step-number{width:50px;height:50px;background:#d44c2f;color:white;font-size:1.5rem;font-weight:700;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 15px;}
+        .step h4{font-size:1.2rem;margin-bottom:10px;color:#1e3a5f;}
+        .step p{color:#2c3e50;font-size:0.9rem;}
+        .resource-section{background:#fff;padding:60px 0;}
+        .video-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-top:30px;}
+        .video-card{border:1px solid #eef2f6;border-radius:16px;padding:20px;transition:0.3s;}
+        .video-card:hover{border-color:#d44c2f;}
+        .video-card h3{font-size:1.1rem;margin-bottom:8px;color:#1e3a5f;}
+        .video-card p{color:#2c3e50;font-size:0.9rem;margin-bottom:10px;}
+        .video-card a{color:#d44c2f;text-decoration:none;font-weight:600;font-size:0.9rem;}
+        .footer{background:#1e3a5f;color:white;padding:60px 0 30px;margin-top:40px;}
+        .footer-content{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:40px;margin-bottom:40px;}
+        .footer-col h4{font-size:1.2rem;margin-bottom:20px;color:#a0c0d9;}
+        .footer-col ul{list-style:none;}
+        .footer-col ul li{margin-bottom:10px;}
+        .footer-col ul li a{color:#d0dce8;text-decoration:none;transition:color 0.3s;}
+        .footer-col ul li a:hover{color:#d44c2f;}
+        .copyright{text-align:center;padding-top:30px;border-top:1px solid #2e405d;color:#a0b8d0;}
+        .disclaimer{font-size:0.8rem;margin-top:20px;color:#94a3b8;}
+        @media (max-width:768px){.hero-content h1{font-size:2.2rem;}.navbar{flex-direction:column;gap:15px;}.nav-links{justify-content:center;}}
+    </style>
+</head>
+<body>
+<div class="container">
+    <nav class="navbar">
+        <div class="logo">مِفصال <span>| مرجع عسر القراءة</span></div>
+        <div class="nav-links">
+            <a href="index.html" class="active">الرئيسية</a>
+            <a href="definition.html">تعريف</a>
+            <a href="types.html">أنواع</a>
+            <a href="guide.html">دليل علاجي</a>
+            <a href="resources.html">موارد</a>
+            <a href="contact.html">اتصل بنا</a>
+            <div class="lang-switch">
+                <button class="lang-btn active">العربية</button>
+                <button class="lang-btn" disabled>Français</button>
+            </div>
+        </div>
+    </nav>
+</div>
+
+<div class="container">
+    <div class="hero">
+        <div class="hero-content">
+            <h1>مِفصال: مرجعك الرقمي لفهم عسر القراءة اللغوي</h1>
+            <p>نساعدك على فهم صعوبات القراءة والكتابة لدى طفلك (6–12 سنة) في الجزائر، ونوجّهك إلى الخطوات العملية المناسبة.</p>
+            <div class="hero-buttons">
+                <a href="quiz.html" class="btn-primary">ابدأ الاختبار الآن</a>
+                <a href="#how" class="btn-secondary">كيف نعمل؟</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="طفل يقرأ مع أمه">
+        </div>
+    </div>
+    <div class="alert-bar">
+        <i class="fas fa-exclamation-triangle"></i>
+        الأداة لا تُغني عن تشخيص الطبيب أو المختص في النطق واللغة/علم النفس التربوي، لكنها تساعدك على اتخاذ خطوة أولى مبنية على أسئلة علمية.
+    </div>
+</div>
+
+<div class="container" id="how">
+    <div class="section">
+        <div class="section-title">
+            <h2>ما هو عسر القراءة اللغوي؟</h2>
+        </div>
+        <div style="background:#f1f5f9; padding:30px; border-radius:20px; font-size:1.1rem; color:#1e3a5f;">
+            <p>منصة مِفصال هي مرجع رقمي متخصص، يُعنى بتسليط الضوء على 'عُسر القراءة اللغوي' (Language-Based Dyslexia) وفق رؤية علمية ومنهجية رصينة. يهدف الموقع إلى مدّ جسور المعرفة بين الأهل والمختصين من خلال تقديم تعريفات استشارية لاضطرابات المعالجة اللغوية، واستعراض صورها المتعددة بدءاً من الوعي الصوتي وصولاً إلى تحديات الذاكرة العاملة. كما يقدم الموقع دليلاً علاجياً تطبيقياً يعتمد على استراتيجيات الحواس المتعددة (MSL) والتدريب التراكمي، سعياً لتمكين المتعلمين وتطوير مهاراتهم القرائية والكتابية في بيئة تعليمية داعمة تستند إلى الفهم والتمكين لا العجز.</p>
+            <p style="margin-top:15px; font-size:0.9rem; color:#2c3e50;">هذا تعريف تقديري أولي يستند إلى مصادر علمية، ويهدف للتوعية وليس للتشخيص النهائي.</p>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <div class="section">
+        <div class="section-title">
+            <h2>صور عسر القراءة (الأنواع الرئيسية)</h2>
+            <p>نظرة عامة على المظاهر الأكثر شيوعاً</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card"><div class="feature-icon"><i class="fas fa-ear-listen"></i></div><h3>صعوبة الوعي الصوتي</h3><p>عدم القدرة على تحليل الكلمة إلى أصوات أو دمجها.</p></div>
+            <div class="feature-card"><div class="feature-icon"><i class="fas fa-microphone-alt"></i></div><h3>صعوبة التمييز السمعي</h3><p>الخلط بين الأصوات المتقاربة (س/ص، ت/ط).</p></div>
+            <div class="feature-card"><div class="feature-icon"><i class="fas fa-brain"></i></div><h3>ضعف الذاكرة العاملة اللغوية</h3><p>صعوبة تذكر سلاسل الأصوات أو التعليمات الشفهية.</p></div>
+            <div class="feature-card"><div class="feature-icon"><i class="fas fa-book-open"></i></div><h3>صعوبات القراءة</h3><p>بطء شديد، تهجئة حرفية، حذف أو إضافة حروف.</p></div>
+            <div class="feature-card"><div class="feature-icon"><i class="fas fa-pen"></i></div><h3>صعوبات الكتابة الإملائية</h3><p>أخطاء في المدود والهمزات، عكس الحروف.</p></div>
+            <div class="feature-card"><div class="feature-icon"><i class="fas fa-comments"></i></div><h3>ضعف الوعي الصرفي</h3><p>عدم فهم بنية الكلمة (جمع، تصغير، مشتقات).</p></div>
+        </div>
+    </div>
+</div>
+
+<div class="how-it-works">
+    <div class="container">
+        <div class="section-title">
+            <h2>كيف يعمل الاختبار الاستشاري؟</h2>
+            <p>ثلاث خطوات بسيطة للحصول على توجيه أولي</p>
+        </div>
+        <div class="steps">
+            <div class="step"><div class="step-number">1</div><h4>أجب عن 10 أسئلة</h4><p>أسئلة دقيقة تغطي الوعي الصوتي، الذاكرة العاملة، التمييز السمعي، والعوامل البيئية.</p></div>
+            <div class="step"><div class="step-number">2</div><h4>تحليل تقديري</h4><p>نظامنا يقارن إجاباتك مع أنماط الصعوبات الستة.</p></div>
+            <div class="step"><div class="step-number">3</div><h4>توجيه عملي</h4><p>تحصل على توصيات: نوع المختص المناسب، تمارين منزلية، ومصادر تعليمية.</p></div>
+        </div>
+        <div style="text-align:center; margin-top:40px;">
+            <a href="quiz.html" class="btn-primary">ابدأ الاختبار الآن</a>
+        </div>
+    </div>
+</div>
+
+<div class="resource-section">
+    <div class="container">
+        <div class="section-title">
+            <h2>مكتبة فيديوهات توعوية</h2>
+            <p>مختارات علمية باللغة العربية</p>
+        </div>
+        <div class="video-grid">
+            <div class="video-card"><h3>عسر القراءة والكتابة - تقرير تعليمي</h3><p>شرح مبسط لاختلاف معالجة الدماغ للمعلومات.</p><a href="https://youtu.be/qTMciqs3Kqg" target="_blank">مشاهدة <i class="fas fa-arrow-left"></i></a></div>
+            <div class="video-card"><h3>كيف نعلم الوعي الصوتي؟</h3><p>تمارين عملية في استبدال الأصوات وحذفها.</p><a href="https://youtu.be/UTVBwq7AhvI" target="_blank">مشاهدة <i class="fas fa-arrow-left"></i></a></div>
+            <div class="video-card"><h3>علاج الديسلكسيا (أورتون جيلينجهام)</h3><p>طريقة متعددة الحواس لتعليم القراءة.</p><a href="https://youtu.be/Vajh_0VIVVg" target="_blank">مشاهدة <i class="fas fa-arrow-left"></i></a></div>
+            <div class="video-card"><h3>تحليل الكلمات إلى مقاطع صوتية</h3><p>درس تطبيقي مع أمثلة.</p><a href="https://youtu.be/CCzqZ85znt0" target="_blank">مشاهدة <i class="fas fa-arrow-left"></i></a></div>
+        </div>
+    </div>
+</div>
+
+<div class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-col"><h4>مِفصال</h4><ul><li><a href="#">من نحن</a></li><li><a href="contact.html">اتصل بنا</a></li><li><a href="#">سياسة الخصوصية</a></li></ul></div>
+            <div class="footer-col"><h4>الأدوات</h4><ul><li><a href="quiz.html">الاختبار الاستشاري</a></li><li><a href="resources.html">مكتبة التمارين</a></li><li><a href="#">دليل المختصين</a></li></ul></div>
+            <div class="footer-col"><h4>المصادر</h4><ul><li><a href="resources.html">مدونة</a></li><li><a href="resources.html">فيديوهات</a></li><li><a href="resources.html">أبحاث ودراسات</a></li></ul></div>
+        </div>
+        <div class="copyright"><p>© 2025 منصة مِفصال - مشروع تطوعي جزائري | جميع الحقوق محفوظة</p><p class="disclaimer">هذه المنصة إرشادية ولا تغني عن الاستشارة الطبية أو التربوية المتخصصة.</p></div>
+    </div>
+</div>
+</body>
+</html>
